@@ -21,7 +21,7 @@ window.LEASY_AI = {
   endpoint: 'https://leasy-advanced.pages.dev/api/chat',
   fileEndpoint: 'https://leasy-advanced.pages.dev/api/file',
   reminderEndpoint: 'https://leasy-advanced.pages.dev/api/reminder',
-  conversationId: 'lionel',
+  conversationId: 'portfolio-public',
   timeout: 30000,
   maxHistory: 8
 };
